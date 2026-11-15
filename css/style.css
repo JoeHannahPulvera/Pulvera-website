@@ -1,9 +1,239 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
 header {
     background-color: #102A43;
     display: flex;
     justify-content: center;
     gap: 200px;
+    padding-top:15px;
+    padding-bottom:15px;
+    font-family: 'Inter', sans-serif;
+    align-items: center;
+}
+.logo img{
+    width: 200px;
+    height:auto;
+}
+.navItems a{
+    color: white;
+    text-decoration: none;
+    padding: 20px;
+    transition: 0.3s ease;
+}
+.navItems a:hover{
+    color: #00B8D9;
+}
+.applybutton button{
+    border-style: none;
+    background-color: #00B8D9;
+    border-radius: 30px;
+    padding: 13px 30px;
+    color: #102a43;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.applybutton button:hover{
+    background-color: #8fd9e6;
+    transform: translateY(-5px);
 }
 main {
+    background: linear-gradient(to right, #102A43, #1a798a);
+}
+.hero{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 80px;
+}
+#heroContent{
+    padding-top: 20px;
+}
+#heroContent h1, h2, p{
+    color: white;
+    font-family: poppins, sans-serif;
+}
+#heroContent h1{
+    font-size: 70px;
+}
+#heroContent h2{
+    font-size: 30px;
+}
+#heroContent p{
+    font-size: 20px;
+    letter-spacing: 3px;
+}
+#heroContent span{
+    color: #00B8D9;
+}
+.buttons button{
+    border-style: none;
+    border-radius: 30px;
+    background-color: #00B8D9;
+    padding: 15px 35px;
+    font-weight: bold;
+    color: #102A43;
+    transition: 0.3s ease;
+}
+#heroContent .buttons .secondButton{
+    background-color: transparent;
+    border: 1px solid white;
+    color: white;
+}
+.buttons button:hover{
+    background-color: #8fd9e6;
+    transform: translatey(-5px);
+    cursor: pointer;
+}
+#heroContent .buttons .secondButton:hover{
+    background-color: #8fd9e6;
+    transform: translatey(-5px);
+    cursor: pointer;
+    color:#102A43;
+}
+#heroImage img{
+    filter: drop-shadow(
+        0 -10px 15px rgba(255, 255, 255, 0.6)
+    );
+    width: 550px;
+    height: auto
+}
+.Services{
+    border-radius: 50px;
+    background-color: #bad4ed;
+    margin-left:30px;
+    margin-right:30px;
+    padding: 10px 20px;
+    text-align: center;
+    filter: drop-shadow(
+        0 -5px 15px rgba(255, 255, 255, 0.445)
+    );
+}
+.Services h1{
+    color:#102A43;
+    font-family: poppins;
+}
+.Services p{
+    color: #102A43;
+    font-size: 20px;  
+}
+.Services #ServiceContent{
+    display: flex;
+    justify-content: space-between;
+}
+.Services h2{
+    color:#00B8D9;
+}
+.Datalabelling, .MapAnnotations, .MobileAppDevelopment{
+    border-radius: 40px;
+    background-color: white;
+    padding: 20px;
+    margin: 20px;
+    width: 100%;
+}
+.Datalabelling img, .MapAnnotations img, .MobileAppDevelopment img{
+    width: 70px;
+    height: auto; 
+}
+.Datalabelling p, .MapAnnotations p, .MobileAppDevelopment p{
+    font-size: 15px;
+}
+.servicesButton button{
     background-color: #102A43;
+    border-style: none;
+    border-radius: 30px;
+    color:white;
+    padding:10px 150px;
+    margin-bottom: 30px;
+    margin-top:20px;
+    font-size: 15px;
+    font-family: 'Inter', sans-serif;
+    transition: 0.5s ease;
+    cursor: pointer;
+    font-weight: bold;
+}
+.servicesButton button:hover{
+    padding:10px 300px;
+    background: linear-gradient(to right, #7eb2e2, #c8f0f8);
+    color: #102A43;
+    border: 1px solid #102A43;
+}
+.About{
+    display: flex;
+    justify-content: space-between;
+    padding: 70px 90px;
+    gap: 100px;
+    font-family: poppins, sans-serif;
+}
+#AboutUSImage img{
+    width: 500px;
+    height: auto;
+    filter: drop-shadow(
+        0 -3px 15px rgba(255, 255, 255, 0.937)
+    );
+}
+#AboutContent h1{
+    color: white;
+    text-align: center;
+}
+#AboutContent p{
+    font-size: 20px;
+    text-align: justify;
+}
+#AboutContent button{
+    border-style: none;
+    background-color: #00B8D9;
+    border-radius: 30px;
+    padding: 13px 100px;
+    color: #102a43;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+    display: block;
+    margin-left: auto;
+    margin-top: 30px;
+}
+#AboutContent button:hover{
+    padding:13px 200px;
+    background-color: #102A43;
+    color: white;
+}
+footer{
+    background-color: #334155;
+    padding: 30px 90px;
+    align-items: center;
+}
+.socials{
+    display: flex;
+    justify-content: center;
+    gap: 90px;
+    
+}
+.socials img{
+    width: 25px;
+    height: auto;
+    transition: 0.3 ease;
+}
+.socials img:hover{
+    transform: translatey(-5px);
+}
+.footNav{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    align-items: center;
+}
+.footNav a{
+    color: white;
+    text-decoration: none;
+    padding-top: 20px;
+    transition: 0.3s ease;
+}
+.footNav a:hover{
+    color:#00B8D9;
+}
+.footLogo{
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
 }
