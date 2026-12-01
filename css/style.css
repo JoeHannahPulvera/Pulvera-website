@@ -44,7 +44,7 @@ header {
     justify-content: center;
     padding: 75px;
     gap: 70px;
-    background: linear-gradient(to right, #102A43, #1a798a);
+    background: linear-gradient(to right, #102A43, #6de0f79f);
 }
 
 #heroContent h1, h2, p{
@@ -97,7 +97,7 @@ header {
     height: auto
 }
 .Services{
-    background: linear-gradient(to right,  #102A43, #1a798a);
+    background: linear-gradient(to right,  #102A43,  #6de0f79f);
     padding: 10px 20px;
     text-align: center;
     
@@ -165,7 +165,7 @@ header {
 .About{
     padding: 30px 80px;
     font-family: poppins, sans-serif;
-    background: linear-gradient(to left, rgba(99, 250, 250, 0.201), white);
+    background: linear-gradient(to left, rgba(114, 221, 245, 0.379), white);
 }
 #AboutContent h1{
     color: #334155;
@@ -195,7 +195,7 @@ header {
     color: white;
 }
 .Join{
-    background: linear-gradient(to left, rgba(99, 250, 250, 0.201), white);
+    background: linear-gradient(to left, rgba(114, 221, 245, 0.379), white);
     background-color: #FFFFFF;
     padding: 50px;
     font-family: poppins, sans-serif;

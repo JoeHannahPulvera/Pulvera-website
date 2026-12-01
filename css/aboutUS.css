@@ -1,0 +1,416 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+header {
+    background-color: #102A43;
+    display: flex;
+    justify-content: center;
+    gap: 200px;
+    padding-top:15px;
+    padding-bottom:15px;
+    font-family: 'Inter', sans-serif;
+    align-items: center;
+}
+.logo img{
+    width: 200px;
+    height:auto;
+}
+.navItems a{
+    color: white;
+    text-decoration: none;
+    padding: 20px;
+    transition: 0.3s ease;
+}
+.navItems a:hover{
+    color: #00B8D9;
+}
+.applybutton button{
+    border-style: none;
+    background-color: #00B8D9;
+    border-radius: 30px;
+    padding: 13px 30px;
+    color: #102a43;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.applybutton button:hover{
+    background-color: #8fd9e6;
+    transform: translateY(-5px);
+}
+main{
+    background: linear-gradient(to left, rgba(114, 221, 245, 0.379), white);
+}
+.hero{
+    background-image:url(../images/AboutUsheroImage.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat:repeat;
+    border-bottom-left-radius: 100px;
+}
+#Herocontent{
+    background: linear-gradient(to right,  #102A43, #dde0e04a);
+    width: 100%;
+    padding: 60px 80px;
+    box-sizing: border-box;
+    border-bottom-left-radius: 100px;
+}
+#abtUsimg img{
+    width: 1500px;
+    height: auto;
+    filter: drop-shadow(
+        0 7px 20px rgba(27, 38, 96, 0.629)
+    );
+}
+#aboutUsContent h2{
+    font-size: 28px;
+    color:#334155;
+}
+#aboutUsContent p{
+    font-size: 17px;
+    color:#334155;
+    text-align: justify;
+}
+.aboutUs{
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    padding: 60px 100px;
+    font-family: poppins;
+}
+#Herocontent h1, p{
+    color: white;
+}
+#Herocontent h1{
+    font-size: 50px;
+}
+#Herocontent p{
+    font-size: 20px;
+}
+.contactUS{
+    background: linear-gradient(to right,  #102A43,  #6de0f79f);
+    display: flex;
+    justify-content: center;
+}
+.contactUS button{
+    margin: 30px;
+    border-radius: 40px;
+    border-style: none;
+    padding: 15px 200px;
+    font-weight: bold;
+    background-color: #00B8D9;
+    color:#102A43;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+.contactUS button:hover{
+    padding: 15px 300px;
+    background-color: #102A43;
+    color: white;
+    font-family: 'Inter', sans-serif;
+}
+footer{
+    background-color: #334155;
+    padding: 30px 90px;
+    align-items: center;
+}
+.socials{
+    display: flex;
+    justify-content: center;
+    gap: 90px;
+    
+}
+.socials img{
+    width: 25px;
+    height: auto;
+    transition: 0.3 ease;
+}
+.socials img:hover{
+    transform: translatey(-5px);
+}
+.footNav{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    align-items: center;
+}
+.footNav a{
+    color: white;
+    text-decoration: none;
+    padding-top: 20px;
+    transition: 0.3s ease;
+}
+.footNav a:hover{
+    color:#00B8D9;
+}
+.footLogo{
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
+}
+* {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    margin: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+
+/* TABLET RESPONSIVENESS - 1024px and below */
+@media screen and (max-width: 1024px) {
+
+    header {
+        gap: 30px;
+        justify-content: space-between;
+        padding: 15px 30px;
+        flex-wrap: wrap;
+    }
+    .Logo img {
+        width: 160px;
+    }
+
+    .navItems {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 5px;
+    }
+
+    .navItems a {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .applybutton button {
+        padding: 12px 25px;
+    }
+
+    
+    #Herocontent {
+        padding: 45px 50px;
+    }
+
+    #Herocontent h1 {
+        font-size: 40px;
+    }
+
+    #Herocontent p {
+        font-size: 17px;
+    }
+
+    .aboutUs {
+        gap: 35px;
+        padding: 50px 40px;
+        align-items: center;
+    }
+
+    #abtUsimg {
+        flex: 1 1 45%;
+        min-width: 0;
+    }
+
+    #abtUsimg img {
+        width: 100%;
+        height: auto;
+    }
+
+    #aboutUsContent {
+        flex: 1 1 55%;
+        min-width: 0;
+    }
+
+    #aboutUsContent h2 {
+        font-size: 24px;
+    }
+
+    #aboutUsContent p {
+        font-size: 15px;
+    }
+
+    .contactUS button {
+        padding: 15px 100px;
+    }
+    
+    footer {
+        padding: 30px 40px;
+    }
+
+    .socials {
+        gap: 60px;
+    }
+
+    .footNav {
+        gap: 25px;
+        flex-wrap: wrap;
+    }
+}
+
+/* PHONE RESPONSIVENESS - 768px and below*/
+
+@media screen and (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px 15px;
+    }
+
+    .Logo img {
+        width: 150px;
+    }
+
+    .navItems {
+        width: 100%;
+        gap: 0;
+    }
+
+    .navItems a {
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+
+    .applybutton button {
+        padding: 12px 30px;
+    }
+   
+
+    #Herocontent {
+        padding: 35px 25px;
+    }
+
+    #Herocontent h1 {
+        font-size: 35px;
+    }
+
+    #Herocontent p {
+        font-size: 15px;
+    }
+
+    .aboutUs {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        padding: 40px 25px;
+    }
+
+    #abtUsimg {
+        width: 100%;
+    }
+
+    #abtUsimg img {
+        width: 100%;
+        height: auto;
+    }
+
+    #aboutUsContent {
+        width: 100%;
+    }
+
+    #aboutUsContent h2 {
+        font-size: 23px;
+    }
+
+    #aboutUsContent p {
+        font-size: 15px;
+    }
+
+    .contactUS {
+        padding: 10px 15px;
+    }
+
+    .contactUS button {
+        width: 85%;
+        max-width: 420px;
+        padding: 15px 30px;
+    }
+    footer {
+        padding: 30px 15px;
+    }
+
+    .socials {
+        gap: 35px;
+    }
+
+    .socials img {
+        width: 23px;
+    }
+
+    .footNav {
+        flex-direction: column;
+        gap: 5px;
+        padding-top: 20px;
+    }
+
+    .footNav a {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    .footLogo img {
+        width: 150px;
+        max-width: 100%;
+    }
+}
+
+/* PARA SA SMALL MOBILE PHONES - 480px and below*/
+
+@media screen and (max-width: 480px) {
+    .navItems a {
+        padding: 8px;
+        font-size: 12px;
+    }
+
+    .Logo img {
+        width: 130px;
+    }
+
+    #Herocontent {
+        padding: 30px 20px;
+    }
+
+    #Herocontent h1 {
+        font-size: 28px;
+    }
+
+    #Herocontent p {
+        font-size: 13px;
+    }
+
+    .aboutUs {
+        gap: 20px;
+        padding: 30px 20px;
+    }
+
+    #aboutUsContent h2 {
+        font-size: 20px;
+    }
+
+    #aboutUsContent p {
+        font-size: 14px;
+    }
+
+    .contactUS button {
+        width: 90%;
+        padding: 13px 20px;
+        font-size: 14px;
+    }
+    .socials {
+        gap: 25px;
+    }
+
+    .footNav {
+        gap: 3px;
+    }
+}
