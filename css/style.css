@@ -1,6 +1,25 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
 
+* {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    margin: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+/*HEADER - APPLIED SA TANAN NAA SA HEADER*/
 header {
     background-color: #102A43;
     display: flex;
@@ -11,6 +30,7 @@ header {
     font-family: 'Inter', sans-serif;
     align-items: center;
 }
+/*NAVIGATION - START*/
 .logo img{
     width: 200px;
     height:auto;
@@ -38,7 +58,8 @@ header {
     background-color: #8fd9e6;
     transform: translateY(-5px);
 }
-
+/*NAVIGATION - END*/
+/*1ST SECTION - HERO - START*/
 .hero{
     display: flex;
     justify-content: center;
@@ -96,6 +117,8 @@ header {
     width: 550px;
     height: auto
 }
+/*1ST SECTION - HERO - END*/
+/*2ND SECTION - SERVICES - START*/
 .Services{
     background: linear-gradient(to right,  #102A43,  #6de0f79f);
     padding: 10px 20px;
@@ -128,18 +151,24 @@ header {
 .Services h2{
     color:#00B8D9;
 }
-.Datalabelling, .MapAnnotations, .MobileAppDevelopment{
+.Datalabelling, 
+.MapAnnotations, 
+.MobileAppDevelopment{
     border-radius: 40px;
     background-color: white;
     padding: 20px;
     margin: 20px;
     width: 100%;
 }
-.Datalabelling img, .MapAnnotations img, .MobileAppDevelopment img{
+.Datalabelling img, 
+.MapAnnotations img, 
+.MobileAppDevelopment img{
     width: 70px;
     height: auto; 
 }
-.Datalabelling p, .MapAnnotations p, .MobileAppDevelopment p{
+.Datalabelling p, 
+.MapAnnotations p, 
+.MobileAppDevelopment p{
     font-size: 15px;
 }
 .servicesButton button{
@@ -162,6 +191,8 @@ header {
     color: #102A43;
     border: 1px solid #102A43;
 }
+/*2ND SECTION - SERVICES - END*/
+/*3RD SECTION - MISSION - START*/
 .About{
     padding: 30px 80px;
     font-family: poppins, sans-serif;
@@ -241,7 +272,8 @@ header {
     background-color:#102A43;
     color:white;
 }
-
+/*3RD SECTION - MISSION - START*/
+/*FOOTER - START*/
 footer{
     background-color: #334155;
     padding: 30px 90px;
@@ -281,24 +313,9 @@ footer{
     justify-content: center;
     padding-top: 20px;
 }
-* {
-    box-sizing: border-box;
-}
+/*FOOTER - END*/
 
-html {
-    width: 100%;
-    overflow-x: hidden;
-}
 
-body {
-    margin: 0;
-    width: 100%;
-    overflow-x: hidden;
-}
-
-img {
-    max-width: 100%;
-}
 
 /* TABLET RESPONSIVENESS - 1024px and below */
 
@@ -768,6 +785,8 @@ img {
         padding: 30px 18px;
         border-radius: 30px;
     }
+
+    
 
     #joinContents h1 {
         font-size: 26px;

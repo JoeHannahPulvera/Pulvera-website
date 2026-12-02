@@ -1,6 +1,25 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+* {
+    box-sizing: border-box;
+}
 
+html {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    margin: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+/*NAVIGATION - START*/
 header {
     background-color: #102A43;
     display: flex;
@@ -38,9 +57,11 @@ header {
     background-color: #8fd9e6;
     transform: translateY(-5px);
 }
+/*NAVIGATION - END*/
 main{
     background: linear-gradient(to left, rgba(114, 221, 245, 0.379), white);
 }
+/*1ST SECTION - HERO - START*/
 .hero{
     background-image:url(../images/AboutUsheroImage.jpg);
     background-size: cover;
@@ -55,6 +76,17 @@ main{
     box-sizing: border-box;
     border-bottom-left-radius: 100px;
 }
+#Herocontent h1, p{
+    color: white;
+}
+#Herocontent h1{
+    font-size: 50px;
+}
+#Herocontent p{
+    font-size: 20px;
+}
+/*1ST SECTION - HERO - END*/
+/*2ND SECTION - ABOUT US - START*/
 #abtUsimg img{
     width: 1500px;
     height: auto;
@@ -78,15 +110,8 @@ main{
     padding: 60px 100px;
     font-family: poppins;
 }
-#Herocontent h1, p{
-    color: white;
-}
-#Herocontent h1{
-    font-size: 50px;
-}
-#Herocontent p{
-    font-size: 20px;
-}
+/*2ND SECTION - ABOUT US - END*/
+/*3RD SECTION - CONTACT US - START*/
 .contactUS{
     background: linear-gradient(to right,  #102A43,  #6de0f79f);
     display: flex;
@@ -109,6 +134,8 @@ main{
     color: white;
     font-family: 'Inter', sans-serif;
 }
+/*3RD SECTION - CONTACT US - FOOTER*/
+/*FOOTER - START*/
 footer{
     background-color: #334155;
     padding: 30px 90px;
@@ -148,24 +175,7 @@ footer{
     justify-content: center;
     padding-top: 20px;
 }
-* {
-    box-sizing: border-box;
-}
-
-html {
-    width: 100%;
-    overflow-x: hidden;
-}
-
-body {
-    margin: 0;
-    width: 100%;
-    overflow-x: hidden;
-}
-
-img {
-    max-width: 100%;
-}
+/*FOOTER - END*/
 
 
 /* TABLET RESPONSIVENESS - 1024px and below */

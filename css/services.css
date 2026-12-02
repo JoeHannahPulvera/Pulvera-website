@@ -1,0 +1,686 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+* {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    margin: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+/*NAVIGATION - START */
+header {
+    background-color: #102A43;
+    display: flex;
+    justify-content: center;
+    gap: 200px;
+    padding-top:15px;
+    padding-bottom:15px;
+    font-family: 'Inter', sans-serif;
+    align-items: center;
+}
+.logo img{
+    width: 200px;
+    height:auto;
+}
+.navItems a{
+    color: white;
+    text-decoration: none;
+    padding: 20px;
+    transition: 0.3s ease;
+}
+.navItems a:hover{
+    color: #00B8D9;
+}
+.applybutton button{
+    border-style: none;
+    background-color: #00B8D9;
+    border-radius: 30px;
+    padding: 13px 30px;
+    color: #102a43;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.applybutton button:hover{
+    background-color: #8fd9e6;
+    transform: translateY(-5px);
+}
+/*NAVIGATION - END*/
+main{
+    background: linear-gradient(to left, rgba(114, 221, 245, 0.379), white);
+}
+/*1ST SECTION - HERO - START*/
+.hero{
+    background-image: url(../images/ServicesHeroImg.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat:repeat;
+    border-bottom-right-radius: 100px;
+}
+#HerocontentServices{
+    background: linear-gradient(to right,  #102A43, #dde0e018);
+    width: 100%;
+    padding: 60px 80px;
+    box-sizing: border-box;
+    border-bottom-right-radius: 100px;
+}
+#HerocontentServices h1, p{
+    color: white;
+}
+#HerocontentServices h1{
+    font-size: 50px;
+}
+#HerocontentServices p{
+    font-size: 20px;
+}
+/*1ST SECTION - HERO - END*/
+/*2nd SECTION - SERVICES - START*/
+.Services{
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+}
+#AIDataLabelling, 
+#MapAnnotation, 
+#MobileAppDevelopment{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border-radius: 20px;
+    margin: 20px;
+    background-color: #dbedff;
+    width: 100%;
+    padding: 30px;
+    filter: drop-shadow(
+        0 7px 20px rgba(27, 38, 96, 0.459)
+    );
+}
+.AIDataLabellingTop, 
+.MapAnnotationTop, 
+.MobileAppDevelopmentTop {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+.AIDataLabellingImage img, 
+.MapAnnotationImage img, 
+.MobileAppDevelopmentImage img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 20px;
+    filter: drop-shadow(
+        0 7px 20px rgba(27, 38, 96, 0.629)
+    );
+}
+.AIDataLabellingContents,
+.MapAnnotationContents, 
+.MobileAppDevelopmentsContents {
+    flex: 1;
+}
+.AIDataLabellingFeatures, 
+.MapAnnotationFeatures, 
+.MobileAppDevFeatures {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.AIDataLabellingFeatures p, 
+.MapAnnotationFeatures p, 
+.MobileAppDevFeatures p {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    color:#00B8D9;
+    font-family: poppins;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.AIDataLabellingFeatures img, 
+.MapAnnotationFeatures img, 
+.MobileAppDevFeatures img {
+    width: 20px;
+    height: auto;
+    
+}
+.AIDataLabellingContents h2,
+.MapAnnotationContents h2, 
+.MobileAppDevelopmentsContents h2{
+    font-family: poppins;
+    color: #334155;
+    font-size: 17px;
+}
+.AIDataLabellingContents p,
+.MapAnnotationContents p, 
+.MobileAppDevelopmentsContents p{
+    font-family: poppins;
+    color: #334155;
+    font-size: 13px;
+}
+/*2ND SECTION - SERVICES - END*/
+/*3RD SECTION - QUALITIES - START*/
+.qualities{
+    background: linear-gradient(to right,  #102A43,  #6de0f79f);
+}
+#qualitiesTop{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    
+}
+#qualitiesTop h1{
+    white-space: nowrap;
+    font-family: 'Poppins', sans-serif;
+    color:#ffffff;
+    font-size: 40px;
+}
+.horizontalLine {
+    flex: 1;
+    height: 1px;
+    background-color: #ffffff;
+}
+#qualitiesContents{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 30px;
+
+}
+.QualityData,
+.TrainedAnnotators,
+.TechnologySolutions{
+    display: flex;
+    justify-content: center;
+    gap:30px;
+}
+.QualityDataImg img,
+.TrainedAnnotatorsImg img,
+.TechnologySolutionsImg img{
+    width: 200px;
+    height: auto;
+    filter: drop-shadow(
+        0 7px 20px rgba(197, 249, 248, 0.837)
+    );
+}
+.verticalLine {
+    border-left: 2px solid #ffffff;
+    height: 150px;
+}
+.QualityDataTexts h2,
+.TrainedAnnotatorsTexts h2,
+.TechnologySolutions h2{
+    font-family: poppins; 
+    color: #ffffff;
+}
+span{
+    color: #00B8D9;
+}
+.QualityDataTexts p,
+.TrainedAnnotatorsTexts p,
+.TechnologySolutions p{
+    font-family: poppins; 
+    color: #ffffff;
+}
+.LearnMore{
+    display: flex;
+    justify-content: center;
+}
+.LearnMore button{
+    margin: 30px;
+    border-radius: 40px;
+    border-style: none;
+    padding: 15px 200px;
+    font-weight: bold;
+    background-color: #00B8D9;
+    color:#102A43;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+.LearnMore button:hover{
+    padding: 15px 300px;
+    background-color: #102A43;
+    color: white;
+    font-family: 'Inter', sans-serif;
+}
+/*3RD SECTION - QUALITIES - END*/
+/*FOOTER - START*/
+footer{
+    background-color: #334155;
+    padding: 30px 90px;
+    align-items: center;
+}
+.socials{
+    display: flex;
+    justify-content: center;
+    gap: 90px;
+    
+}
+.socials img{
+    width: 25px;
+    height: auto;
+    transition: 0.3 ease;
+}
+.socials img:hover{
+    transform: translatey(-5px);
+}
+.footNav{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    align-items: center;
+}
+.footNav a{
+    color: white;
+    text-decoration: none;
+    padding-top: 20px;
+    transition: 0.3s ease;
+}
+.footNav a:hover{
+    color:#00B8D9;
+}
+.footLogo{
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
+}
+/*FOOTER - END*/
+
+/* TABLET RESPONSIVENESS - 1024px and below */
+@media screen and (max-width: 1024px) {
+
+    header {
+        gap: 30px;
+        justify-content: space-between;
+        padding: 15px 30px;
+        flex-wrap: wrap;
+    }
+    .Logo img {
+        width: 160px;
+    }
+
+    .navItems {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 5px;
+    }
+
+    .navItems a {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .applybutton button {
+        padding: 12px 25px;
+    }
+    #HerocontentServices {
+        padding: 50px 40px;
+    }
+
+    #HerocontentServices h1 {
+        font-size: 42px;
+    }
+
+    #HerocontentServices p {
+        font-size: 18px;
+    }
+
+    .Services {
+        flex-wrap: wrap;
+        justify-content: center;
+        margin: 15px;
+    }
+
+    #AIDataLabelling,
+    #MapAnnotation,
+    #MobileAppDevelopment {
+        width: calc(50% - 40px);
+        min-width: 0;
+        margin: 15px;
+        padding: 20px;
+    }
+
+    .AIDataLabellingTop,
+    .MapAnnotationTop,
+    .MobileAppDevelopmentTop {
+        gap: 15px;
+    }
+
+    .AIDataLabellingImage img,
+    .MapAnnotationImage img,
+    .MobileAppDevelopmentImage img {
+        width: 140px;
+        height: 140px;
+    }
+
+    #qualitiesTop h1 {
+        font-size: 30px;
+    }
+
+    #qualitiesContents {
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+
+    .QualityData,
+    .TrainedAnnotators,
+    .TechnologySolutions {
+        flex: 1 1 250px;
+        min-width: 0;
+        gap: 20px;
+    }
+
+    .QualityDataImg img,
+    .TrainedAnnotatorsImg img,
+    .TechnologySolutionsImg img {
+        width: 100px;
+    }
+
+    .verticalLine {
+        height: 100px;
+    }
+
+    .LearnMore button {
+        width: 70%;
+        padding: 15px 20px;
+    }
+
+    .LearnMore button:hover {
+        padding: 15px 20px;
+    }
+    footer {
+        padding: 30px 40px;
+    }
+
+    .socials {
+        gap: 60px;
+    }
+
+    .footNav {
+        gap: 25px;
+        flex-wrap: wrap;
+    }
+}
+/* PHONE RESPONSIVENESS - 768px and below*/
+
+@media screen and (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px 15px;
+    }
+
+    .Logo img {
+        width: 150px;
+    }
+
+    .navItems {
+        width: 100%;
+        gap: 0;
+    }
+
+    .navItems a {
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+
+    .applybutton button {
+        padding: 12px 30px;
+    }
+    
+    .hero,
+    #HerocontentServices {
+        border-bottom-right-radius: 50px;
+    }
+
+    #HerocontentServices {
+        padding: 40px 25px;
+    }
+
+    #HerocontentServices h1 {
+        font-size: 36px;
+    }
+
+    #HerocontentServices p {
+        font-size: 16px;
+    }
+
+    .Services {
+        flex-direction: column;
+        align-items: center;
+        margin: 10px;
+    }
+
+    #AIDataLabelling,
+    #MapAnnotation,
+    #MobileAppDevelopment {
+        width: 100%;
+        max-width: 550px;
+        margin: 15px 0;
+        padding: 25px;
+    }
+
+    .AIDataLabellingImage img,
+    .MapAnnotationImage img,
+    .MobileAppDevelopmentImage img {
+        width: 150px;
+        height: 150px;
+    }
+
+    .AIDataLabellingContents h2,
+    .MapAnnotationContents h2,
+    .MobileAppDevelopmentsContents h2 {
+        font-size: 18px;
+    }
+
+    .AIDataLabellingContents p,
+    .MapAnnotationContents p,
+    .MobileAppDevelopmentsContents p {
+        font-size: 13px;
+    }
+
+    .AIDataLabellingFeatures p,
+    .MapAnnotationFeatures p,
+    .MobileAppDevFeatures p {
+        font-size: 13px;
+        letter-spacing: 1px;
+    }
+
+    #qualitiesTop {
+        gap: 10px;
+        padding: 0 15px;
+    }
+
+    #qualitiesTop h1 {
+        font-size: 24px;
+        text-align: center;
+        white-space: normal;
+    }
+
+    #qualitiesContents {
+        flex-direction: column;
+        align-items: center;
+        padding: 25px;
+    }
+
+    .QualityData,
+    .TrainedAnnotators,
+    .TechnologySolutions {
+        width: 100%;
+        max-width: 450px;
+        justify-content: flex-start;
+        align-items: center;
+    }
+
+    .verticalLine {
+        display: none;
+    }
+
+    .QualityDataImg img,
+    .TrainedAnnotatorsImg img,
+    .TechnologySolutionsImg img {
+        width: 90px;
+    }
+
+    .LearnMore button {
+        width: 80%;
+        padding: 15px 20px;
+    }
+
+    .LearnMore button:hover {
+        padding: 15px 20px;
+    }
+    footer {
+        padding: 30px 15px;
+    }
+
+    .socials {
+        gap: 35px;
+    }
+
+    .socials img {
+        width: 23px;
+    }
+
+    .footNav {
+        flex-direction: column;
+        gap: 5px;
+        padding-top: 20px;
+    }
+
+    .footNav a {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    .footLogo img {
+        width: 150px;
+        max-width: 100%;
+    }
+}
+/* PARA SA SMALL MOBILE PHONES - 480px and below*/
+
+@media screen and (max-width: 480px) {
+    .navItems a {
+        padding: 8px;
+        font-size: 12px;
+    }
+
+    .Logo img {
+        width: 130px;
+    }
+    #HerocontentServices {
+        padding: 30px 20px;
+    }
+
+    #HerocontentServices h1 {
+        font-size: 30px;
+    }
+
+    #HerocontentServices p {
+        font-size: 14px;
+    }
+    #AIDataLabelling,
+    #MapAnnotation,
+    #MobileAppDevelopment {
+        padding: 18px;
+        gap: 15px;
+    }
+
+    .AIDataLabellingTop,
+    .MapAnnotationTop,
+    .MobileAppDevelopmentTop {
+        gap: 12px;
+    }
+
+    .AIDataLabellingImage img,
+    .MapAnnotationImage img,
+    .MobileAppDevelopmentImage img {
+        width: 100px;
+        height: 100px;
+        border-radius: 15px;
+    }
+
+    .AIDataLabellingContents h2,
+    .MapAnnotationContents h2,
+    .MobileAppDevelopmentsContents h2 {
+        font-size: 15px;
+        margin-top: 0;
+    }
+
+    .AIDataLabellingContents p,
+    .MapAnnotationContents p,
+    .MobileAppDevelopmentsContents p {
+        font-size: 11px;
+        line-height: 1.5;
+    }
+
+    .AIDataLabellingFeatures p,
+    .MapAnnotationFeatures p,
+    .MobileAppDevFeatures p {
+        font-size: 11px;
+        letter-spacing: 0;
+    }
+
+    .AIDataLabellingFeatures img,
+    .MapAnnotationFeatures img,
+    .MobileAppDevFeatures img {
+        width: 16px;
+    }
+
+    #qualitiesTop h1 {
+        font-size: 20px;
+    }
+
+    .QualityData,
+    .TrainedAnnotators,
+    .TechnologySolutions {
+        gap: 15px;
+    }
+
+    .QualityDataImg img,
+    .TrainedAnnotatorsImg img,
+    .TechnologySolutionsImg img {
+        width: 65px;
+    }
+
+    .QualityDataTexts h2,
+    .TrainedAnnotatorsTexts h2,
+    .TechnologySolutionsTexts h2 {
+        font-size: 16px;
+    }
+
+    .QualityDataTexts p,
+    .TrainedAnnotatorsTexts p,
+    .TechnologySolutionsTexts p {
+        font-size: 12px;
+    }
+
+    .LearnMore button {
+        width: 90%;
+        font-size: 13px;
+    }
+    .socials {
+        gap: 25px;
+    }
+
+    .footNav {
+        gap: 3px;
+    }
+}
