@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+* {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    margin: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+/*NAVIGATION - START */
+header {
+    background-color: #102A43;
+    display: flex;
+    justify-content: center;
+    gap: 200px;
+    padding-top:15px;
+    padding-bottom:15px;
+    font-family: 'Inter', sans-serif;
+    align-items: center;
+}
+.logo img{
+    width: 200px;
+    height:auto;
+}
+.navItems a{
+    color: white;
+    text-decoration: none;
+    padding: 20px;
+    transition: 0.3s ease;
+}
+.navItems a:hover{
+    color: #00B8D9;
+}
+.applybutton button{
+    border-style: none;
+    background-color: #00B8D9;
+    border-radius: 30px;
+    padding: 13px 30px;
+    color: #102a43;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.applybutton button:hover{
+    background-color: #8fd9e6;
+    transform: translateY(-5px);
+}
+/*NAVIGATION - END*/
+main{
+    background: linear-gradient(to left, rgba(114, 221, 245, 0.379), white);
+}
+/*1ST SECTION - HERO - START*/
+.hero{
+    background-image: url(../images/CareersHeroImg.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat:repeat;
+    border-bottom-right-radius: 100px;
+}
+#HerocontentCareers{
+    background: linear-gradient(to right,  #102A43, #dde0e018);
+    width: 100%;
+    padding: 60px 80px;
+    box-sizing: border-box;
+    border-bottom-right-radius: 100px;
+}
+#HerocontentCareers h1, p{
+    color: white;
+}
+#HerocontentCareers h1{
+    font-size: 50px;
+}
+#HerocontentCareers p{
+    font-size: 20px;
+}
+/*1ST SECTION - HERO - END*/
