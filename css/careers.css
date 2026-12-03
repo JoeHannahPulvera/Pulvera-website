@@ -86,3 +86,70 @@ main{
     font-size: 20px;
 }
 /*1ST SECTION - HERO - END*/
+/* TABLET RESPONSIVENESS - 1024px and below */
+@media screen and (max-width: 1024px) {
+
+    header {
+        gap: 30px;
+        justify-content: space-between;
+        padding: 15px 30px;
+        flex-wrap: wrap;
+    }
+    .Logo img {
+        width: 160px;
+    }
+
+    .navItems {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 5px;
+    }
+
+    .navItems a {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .applybutton button {
+        padding: 12px 25px;
+    }
+}   
+/* PHONE RESPONSIVENESS - 768px and below*/
+
+@media screen and (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px 15px;
+    }
+
+    .Logo img {
+        width: 150px;
+    }
+
+    .navItems {
+        width: 100%;
+        gap: 0;
+    }
+
+    .navItems a {
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+
+    .applybutton button {
+        padding: 12px 30px;
+    }
+}
+@media screen and (max-width: 480px) {
+    .navItems a {
+        padding: 8px;
+        font-size: 12px;
+    }
+
+    .Logo img {
+        width: 130px;
+    }
+}
