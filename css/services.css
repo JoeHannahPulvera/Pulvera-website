@@ -18,6 +18,9 @@ body {
 img {
     max-width: 100%;
 }
+button{
+    font-family: 'Inter', sans-serif;
+}
 /*NAVIGATION - START */
 header {
     background-color: #102A43;
@@ -68,6 +71,7 @@ main{
     background-position: center;
     background-repeat:repeat;
     border-bottom-right-radius: 100px;
+    font-family: poppins, sans-serif;
 }
 #HerocontentServices{
     background: linear-gradient(to right,  #102A43, #dde0e018);
@@ -263,6 +267,7 @@ footer{
     background-color: #334155;
     padding: 30px 90px;
     align-items: center;
+    font-family: 'Inter', sans-serif;;
 }
 .socials{
     display: flex;

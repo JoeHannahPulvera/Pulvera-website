@@ -68,6 +68,7 @@ main{
     background-position: center;
     background-repeat:repeat;
     border-bottom-left-radius: 100px;
+    font-family: poppins, sans-serif;
 }
 #Herocontent{
     background: linear-gradient(to right,  #102A43, #dde0e04a);
