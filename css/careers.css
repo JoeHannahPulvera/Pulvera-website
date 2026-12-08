@@ -325,7 +325,7 @@ span{
     border-style: none;
     transform: translatey(-5px);
 }
-/*4TH SECTION - JOIN US - START*/
+/*4TH SECTION - JOIN US - END*/
 /*FOOTER - START*/
 footer{
     background-color: #334155;
@@ -901,7 +901,7 @@ footer{
     .JoinUsbtn button {
         padding: 12px 35px;
         font-size: 16px;
-}
+    }
     .socials {
         gap: 25px;
     }

@@ -1,0 +1,852 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+* {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    margin: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+/*NAVIGATION - START*/
+header {
+    background-color: #102A43;
+    display: flex;
+    justify-content: center;
+    gap: 200px;
+    padding-top:15px;
+    padding-bottom:15px;
+    font-family: 'Inter', sans-serif;
+    align-items: center;
+}
+.logo img{
+    width: 200px;
+    height:auto;
+}
+.navItems a{
+    color: white;
+    text-decoration: none;
+    padding: 20px;
+    transition: 0.3s ease;
+}
+.navItems a:hover{
+    color: #00B8D9;
+}
+.applybutton button{
+    border-style: none;
+    background-color: #00B8D9;
+    border-radius: 30px;
+    padding: 13px 30px;
+    color: #102a43;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.applybutton button:hover{
+    background-color: #8fd9e6;
+    transform: translateY(-5px);
+}
+/*NAVIGATION - END*/
+main{
+    background: linear-gradient(to left, rgba(114, 221, 245, 0.379), white);
+}
+/*1ST SECTION - HERO - START*/
+.hero{
+    background-image:url(../images/LearnMore-hero.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat:no-repeat;
+    border-bottom-left-radius: 100px;
+    font-family: poppins, sans-serif;
+}
+#HerocontentLearnMore{
+    background: linear-gradient(to right,  #102A43, #dde0e04a);
+    width: 100%;
+    padding: 60px 80px;
+    box-sizing: border-box;
+    border-bottom-left-radius: 100px;
+}
+#HerocontentLearnMore h1, p{
+    color: white;
+}
+#HerocontentLearnMore h1{
+    font-size: 50px;
+}
+#HerocontentLearnMore p{
+    font-size: 20px;
+}
+/*1ST SECTION - HERO - END*/
+/*2ND SECTION - WHAT IS THIS JOB - START */
+.WhatIsThisJob,
+.ProjectType,
+.Growth{
+    display: flex;
+    background-color: #dbedff;
+    justify-content: center;
+    border-radius: 20px;
+    margin:40px 30px;
+    font-family: poppins, sans-serif;
+    color: #334155;
+    filter: drop-shadow(
+        0 7px 20px rgba(27, 38, 96, 0.629)
+    );
+    padding: 10px 20px;
+    gap: 50px;
+}
+.WhatIsThisJobIcon img{
+    width: 500px;
+    height: auto;
+    filter: drop-shadow(
+        0 7px 20px rgba(27, 38, 96, 0.629)
+    );
+}
+.WhatIsThisTexts p{
+    color: #334155;
+    text-align: justify;
+}
+.WhatIsThisJobImage img{
+    border-bottom-right-radius: 70px;
+    border-top-left-radius: 70px;
+    filter: drop-shadow(
+        0 7px 20px rgba(27, 38, 96, 0.629)
+    );
+    padding-right: 20px;
+    width: 900px;
+    height: auto;
+}
+/*2ND SECTION - WHAT IS THIS JOB - END */
+/*3RD SECTION - PROJECT TYPE - START */
+.ProjectType{
+    align-items: center;
+}
+.verticalLine {
+    border-left: 2px solid #00B8D9;
+    height: 300px;
+}
+.ProjecttypeImage img{
+    width: 700px;
+    height: auto;
+    filter: drop-shadow(
+        0 7px 20px rgba(27, 38, 96, 0.629)
+    );
+}   
+.ProjectTypeContent p{
+    color: #334155;
+    padding-right: 30px;
+    text-align: justify;
+}
+.ProjectTypeContent img{
+    width: 17px;
+    height: auto;
+}
+/*3RD SECTION - PROJECT TYPE - END */
+/*4TH SECTION - NEWBIE ADVANTAGE - START */
+.NewBieAdvantage{
+    margin: 40px 30px ;
+    font-family: poppins, sans-serif;
+    color: #334155;
+    filter: drop-shadow(
+        0 7px 20px rgba(27, 38, 96, 0.629)
+    );
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.head,
+.FastCash,
+.IncomeProtection{
+    border-radius: 20px;
+    background-color: #dbedff;
+    width: 100%;
+    padding: 10px 20px;
+    align-items: center;
+}
+.head p,
+.FastCash p,
+.IncomeProtection p,
+.Growth p{
+    color: #334155;
+    text-align: justify;
+}
+.FastCash img,
+.IncomeProtection img{
+    width: 80px;
+    height: auto;
+    filter: drop-shadow(
+        0 7px 20px rgba(27, 38, 96, 0.629)
+    );
+    display: block;
+    margin: 0 auto;
+}
+.head h1{
+    color: #00B8D9;
+}
+.FastCash h2,
+.IncomeProtection h2{
+    color: #00B8D9;
+    font-size: 20px;
+}
+strong{
+    color: #00B8D9;
+}
+/*4TH SECTION - NEWBIE ADVANTAGE - END */
+/*5TH SECTION - CAREER GROWTH - START */
+.Growth img{
+    width: 300px;
+    height: auto;
+    filter: drop-shadow(
+        0 7px 20px rgba(27, 38, 96, 0.629)
+    );
+}
+.CareerGrowth img{
+    width: 30px;
+    height: auto;
+}
+.HowToEarnMore h2{
+    color: #00B8D9;
+    font-style: italic;
+}
+/*5TH SECTION - CAREER GROWTH - END */
+/*6TH SECTION - APPLY NOW - START */
+.ApplyNow{
+    background: linear-gradient(to right,  #102A43,  #6de0f79f);
+    display: flex;
+    justify-content: center;
+    color: white;
+    font-family: poppins, sans-serif;
+    gap:20px;
+    padding: 10px;
+}
+.ApplyNow button{
+    color: white;
+    border-radius: 40px;
+    background-color: transparent;
+    border-color: white;
+    border-style: solid;
+    padding: 1px 30px;
+    font-size: 20px;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+.ApplyNow button:hover{
+    color: white;
+    background-color: #102A43;
+    border-style: none;
+    transform: translatey(-5px);
+}
+/*6TH SECTION - APPLY NOW - END */
+/*FOOTER - START*/
+footer{
+    background-color: #334155;
+    padding: 30px 90px;
+    align-items: center;
+    font-family: 'Inter', sans-serif;;
+}
+.socials{
+    display: flex;
+    justify-content: center;
+    gap: 90px;
+    
+}
+.socials img{
+    width: 25px;
+    height: auto;
+    transition: 0.3 ease;
+}
+.socials img:hover{
+    transform: translatey(-5px);
+}
+.footNav{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    align-items: center;
+}
+.footNav a{
+    color: white;
+    text-decoration: none;
+    padding-top: 20px;
+    transition: 0.3s ease;
+}
+.footNav a:hover{
+    color:#00B8D9;
+}
+.footLogo{
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
+}
+/*FOOTER - END*/
+/* TABLET RESPONSIVENESS - 1024px and below */
+@media screen and (max-width: 1024px) {
+
+    header {
+        gap: 30px;
+        justify-content: space-between;
+        padding: 15px 30px;
+        flex-wrap: wrap;
+    }
+    .Logo img {
+        width: 160px;
+    }
+
+    .navItems {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 5px;
+    }
+
+    .navItems a {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .applybutton button {
+        padding: 12px 25px;
+    }
+     /* MAIN - HERO */
+    #HerocontentLearnMore {
+        padding: 50px 40px;
+    }
+
+    #HerocontentLearnMore h1 {
+        font-size: 42px;
+    }
+
+    #HerocontentLearnMore p {
+        font-size: 18px;
+    }
+
+    /* WHAT IS THIS JOB */
+    .WhatIsThisJob {
+        display: grid;
+        grid-template-columns: 120px 1fr 0.9fr;
+        align-items: center;
+        gap: 25px;
+        margin: 30px 20px;
+        padding: 25px;
+    }
+
+    .WhatIsThisJobIcon img {
+        width: 120px;
+    }
+
+    .WhatIsThisTexts h1 {
+        font-size: 23px;
+    }
+
+    .WhatIsThisTexts p {
+        font-size: 14px;
+    }
+
+    .WhatIsThisJobImage img {
+        width: 100%;
+        padding-right: 0;
+        border-radius: 20px;
+    }
+
+    /* PROJECT TYPE */
+    .ProjectType {
+        display: grid;
+        grid-template-columns: minmax(180px, 0.8fr) 2px minmax(0, 1.2fr);
+        gap: 25px;
+        margin: 30px 20px;
+        padding: 25px;
+    }
+
+    .ProjecttypeImage img {
+        width: 100%;
+    }
+
+    .verticalLine {
+        height: 220px;
+    }
+
+    .ProjectTypeContent h1 {
+        font-size: 23px;
+    }
+
+    .ProjectTypeContent p {
+        font-size: 14px;
+        padding-right: 0;
+    }
+
+    /* NEWBIE ADVANTAGE */
+    .NewBieAdvantage {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+        margin: 30px 20px;
+    }
+
+    .head {
+        grid-column: 1 / -1;
+    }
+
+    .head,
+    .FastCash,
+    .IncomeProtection {
+        padding: 20px;
+    }
+
+    .head h1 {
+        font-size: 23px;
+    }
+
+    .FastCash h2,
+    .IncomeProtection h2 {
+        font-size: 18px;
+    }
+
+    .head p,
+    .FastCash p,
+    .IncomeProtection p {
+        font-size: 14px;
+    }
+
+    /* CAREER GROWTH */
+    .Growth {
+        display: grid;
+        grid-template-columns: 1fr 2px 1fr 150px;
+        align-items: center;
+        gap: 20px;
+        margin: 30px 20px;
+        padding: 25px;
+    }
+
+    .Growth > img {
+        width: 100%;
+    }
+
+    .Growth h1 {
+        font-size: 22px;
+    }
+
+    .Growth h2 {
+        font-size: 17px;
+    }
+
+    .Growth p {
+        font-size: 13px;
+    }
+
+    /* APPLY NOW */
+    .ApplyNow {
+        padding: 20px 30px;
+        align-items: center;
+        flex-wrap: wrap;
+        text-align: center;
+    }
+
+    .ApplyNow h1 {
+        font-size: 22px;
+    }
+
+    .ApplyNow button {
+        font-size: 16px;
+        padding: 10px 25px;
+    }
+    footer {
+        padding: 30px 40px;
+    }
+
+    .socials {
+        gap: 60px;
+    }
+
+    .footNav {
+        gap: 25px;
+        flex-wrap: wrap;
+    }
+}
+/* PHONE RESPONSIVENESS - 768px and below*/
+
+@media screen and (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px 15px;
+    }
+
+    .Logo img {
+        width: 150px;
+    }
+
+    .navItems {
+        width: 100%;
+        gap: 0;
+    }
+
+    .navItems a {
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+
+    .applybutton button {
+        padding: 12px 30px;
+    }
+    /* MAIN - HERO */
+    .hero,
+    #HerocontentLearnMore {
+        border-bottom-left-radius: 50px;
+    }
+
+    #HerocontentLearnMore {
+        padding: 45px 30px;
+    }
+
+    #HerocontentLearnMore h1 {
+        font-size: 35px;
+    }
+
+    #HerocontentLearnMore p {
+        font-size: 16px;
+    }
+
+    /* WHAT IS THIS JOB */
+    .WhatIsThisJob {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+        margin: 25px 20px;
+        padding: 25px;
+    }
+
+    .WhatIsThisJobIcon img {
+        width: 120px;
+    }
+
+    .WhatIsThisTexts h1 {
+        font-size: 23px;
+    }
+
+    .WhatIsThisTexts p {
+        font-size: 14px;
+        text-align: justify;
+    }
+
+    .WhatIsThisJobImage img {
+        width: 100%;
+        padding: 0;
+        border-radius: 20px;
+    }
+
+    /* PROJECT TYPE */
+    .ProjectType {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+        margin: 25px 20px;
+        padding: 25px;
+    }
+
+    .ProjecttypeImage img {
+        width: 250px;
+        max-width: 100%;
+    }
+
+    .ProjectType .verticalLine {
+        display: none;
+    }
+
+    .ProjectTypeContent {
+        width: 100%;
+    }
+
+    .ProjectTypeContent h1 {
+        font-size: 23px;
+    }
+
+    .ProjectTypeContent p {
+        font-size: 14px;
+        padding: 0;
+        text-align: justify;
+    }
+
+    /* NEWBIE ADVANTAGE */
+    .NewBieAdvantage {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        margin: 25px 20px;
+    }
+
+    .head,
+    .FastCash,
+    .IncomeProtection {
+        width: 100%;
+        padding: 25px;
+    }
+
+    .head h1 {
+        font-size: 23px;
+    }
+
+    .FastCash h2,
+    .IncomeProtection h2 {
+        font-size: 18px;
+    }
+
+    .head p,
+    .FastCash p,
+    .IncomeProtection p {
+        font-size: 14px;
+    }
+
+    .FastCash img,
+    .IncomeProtection img {
+        width: 70px;
+    }
+
+    /* CAREER GROWTH */
+    .Growth {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+        margin: 25px 20px;
+        padding: 25px;
+    }
+
+    .Growth .verticalLine {
+        display: none;
+    }
+
+    .HowToEarnMore,
+    .CareerGrowth {
+        width: 100%;
+    }
+
+    .Growth h1 {
+        font-size: 23px;
+    }
+
+    .Growth h2 {
+        font-size: 18px;
+    }
+
+    .Growth p {
+        font-size: 14px;
+        text-align: justify;
+    }
+
+    .Growth > img {
+        width: 200px;
+        max-width: 100%;
+    }
+
+    /* APPLY NOW */
+    .ApplyNow {
+        flex-direction: column;
+        gap: 10px;
+        padding: 25px 20px;
+        text-align: center;
+    }
+
+    .ApplyNow h1 {
+        font-size: 20px;
+    }
+
+    .ApplyNow button {
+        padding: 10px 30px;
+        font-size: 16px;
+    }
+    footer {
+        padding: 30px 15px;
+    }
+
+    .socials {
+        gap: 35px;
+    }
+
+    .socials img {
+        width: 23px;
+    }
+    .footNav {
+        flex-direction: column;
+        gap: 5px;
+        padding-top: 20px;
+    }
+
+    .footNav a {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    .footLogo img {
+        width: 150px;
+        max-width: 100%;
+    }
+}
+@media screen and (max-width: 480px) {
+    .navItems a {
+        padding: 8px;
+        font-size: 12px;
+    }
+
+    .Logo img {
+        width: 130px;
+    }
+    /* MAIN - HERO */
+    .hero,
+    #HerocontentLearnMore {
+        border-bottom-left-radius: 30px;
+    }
+
+    #HerocontentLearnMore {
+        padding: 35px 20px;
+    }
+
+    #HerocontentLearnMore h1 {
+        font-size: 28px;
+    }
+
+    #HerocontentLearnMore p {
+        font-size: 14px;
+    }
+
+    /* WHAT IS THIS JOB */
+    .WhatIsThisJob {
+        margin: 20px 12px;
+        padding: 20px 15px;
+        gap: 15px;
+    }
+
+    .WhatIsThisJobIcon img {
+        width: 90px;
+    }
+
+    .WhatIsThisTexts h1 {
+        font-size: 20px;
+    }
+
+    .WhatIsThisTexts p {
+        font-size: 13px;
+    }
+
+    .WhatIsThisJobImage img {
+        border-radius: 15px;
+    }
+
+    /* PROJECT TYPE */
+    .ProjectType {
+        margin: 20px 12px;
+        padding: 20px 15px;
+        gap: 15px;
+    }
+
+    .ProjecttypeImage img {
+        width: 200px;
+    }
+
+    .ProjectTypeContent h1 {
+        font-size: 20px;
+    }
+
+    .ProjectTypeContent p {
+        font-size: 13px;
+    }
+
+    .ProjectTypeContent img {
+        width: 14px;
+    }
+
+    /* NEWBIE ADVANTAGE */
+    .NewBieAdvantage {
+        margin: 20px 12px;
+        gap: 15px;
+    }
+
+    .head,
+    .FastCash,
+    .IncomeProtection {
+        padding: 20px 15px;
+    }
+
+    .head h1 {
+        font-size: 20px;
+    }
+
+    .head p,
+    .FastCash p,
+    .IncomeProtection p {
+        font-size: 13px;
+    }
+
+    .FastCash h2,
+    .IncomeProtection h2 {
+        font-size: 16px;
+    }
+
+    .FastCash img,
+    .IncomeProtection img {
+        width: 60px;
+    }
+
+    /* CAREER GROWTH */
+    .Growth {
+        margin: 20px 12px;
+        padding: 20px 15px;
+        gap: 15px;
+    }
+
+    .Growth h1 {
+        font-size: 20px;
+    }
+
+    .Growth h2 {
+        font-size: 16px;
+    }
+
+    .Growth p {
+        font-size: 13px;
+    }
+
+    .Growth > img {
+        width: 160px;
+    }
+
+    .CareerGrowth img {
+        width: 22px;
+    }
+
+    /* APPLY NOW */
+    .ApplyNow {
+        padding: 20px 15px;
+    }
+
+    .ApplyNow h1 {
+        font-size: 17px;
+        line-height: 1.5;
+    }
+
+    .ApplyNow button {
+        font-size: 14px;
+        padding: 10px 25px;
+    }
+    .socials {
+        gap: 25px;
+    }
+
+    .footNav {
+        gap: 3px;
+    }
+}
