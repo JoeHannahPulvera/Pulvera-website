@@ -1,0 +1,576 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+* {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    margin: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+/*NAVIGATION - START*/
+header {
+    background-color: #102A43;
+    display: flex;
+    justify-content: center;
+    gap: 200px;
+    padding-top:15px;
+    padding-bottom:15px;
+    font-family: 'Inter', sans-serif;
+    align-items: center;
+}
+.logo img{
+    width: 200px;
+    height:auto;
+}
+.navItems a{
+    color: white;
+    text-decoration: none;
+    padding: 20px;
+    transition: 0.3s ease;
+}
+.navItems a:hover{
+    color: #00B8D9;
+}
+.applybutton button{
+    border-style: none;
+    background-color: #00B8D9;
+    border-radius: 30px;
+    padding: 13px 30px;
+    color: #102a43;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.applybutton button:hover{
+    background-color: #8fd9e6;
+    transform: translateY(-5px);
+}
+/*NAVIGATION - END*/
+main{
+    background: linear-gradient(to left, rgba(114, 221, 245, 0.379), white);
+}
+/*1ST SECTION - HERO - START*/
+.hero{
+    background-image:url(../images/applicationheAD.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat:repeat;
+    border-bottom-left-radius: 100px;
+    font-family: poppins, sans-serif;
+}
+.ApplyheroContent{
+    background: linear-gradient(to right,  #102A43, #dde0e04a);
+    width: 100%;
+    padding: 60px 80px;
+    box-sizing: border-box;
+    border-bottom-left-radius: 100px;
+}
+.ApplyheroContent h1, p{
+    color: white;
+}
+.ApplyheroContent h1{
+    font-size: 50px;
+}
+.ApplyheroContent p{
+    font-size: 20px;
+}
+/*1ST SECTION - HERO - END*/
+/*2ND SECTION - APPLICATION FORM - START*/
+
+/*2ND SECTION - APPLICATION FORM - START*/
+.applicationForm{
+    padding: 60px 100px;
+    font-family: 'Inter', sans-serif;
+}
+
+.ApplicationIntro{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.ApplicationIntro h2{
+    color: #102A43;
+    font-family: 'Poppins', sans-serif;
+    font-size: 35px;
+}
+
+.ApplicationIntro p{
+    color: #334155;
+    font-size: 16px;
+}
+
+#ApplicationForm{
+    background-color: white;
+    width: 100%;
+    max-width: 1000px;
+    margin: auto;
+    padding: 45px;
+    border-radius: 20px;
+    filter: drop-shadow(
+        0 7px 20px rgba(27, 38, 96, 0.25)
+    );
+}
+
+#ApplicationForm h3{
+    color: #102A43;
+    font-family: 'Poppins', sans-serif;
+    font-size: 22px;
+    margin-top: 25px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #00B8D9;
+    padding-bottom: 10px;
+}
+
+.FormRow{
+    display: flex;
+    gap: 25px;
+    margin-bottom: 20px;
+}
+
+.FormGroup{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.FormGroup label{
+    color: #102A43;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.FormGroup input,
+.FormGroup select,
+.FormGroup textarea{
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #b8cbdc;
+    border-radius: 8px;
+    background-color: #f8fbff;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+.FormGroup input:focus,
+.FormGroup select:focus,
+.FormGroup textarea:focus{
+    border-color: #00B8D9;
+    box-shadow: 0 0 5px rgba(0, 184, 217, 0.3);
+}
+
+.FormGroup textarea{
+    height: 120px;
+    resize: vertical;
+}
+
+.FormGroup input[type="file"]{
+    background-color: white;
+    cursor: pointer;
+}
+
+.FormNote{
+    color: #64748b;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.FormAgreement{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.FormAgreement input{
+    width: 17px;
+    height: 17px;
+    accent-color: #00B8D9;
+}
+
+.FormAgreement label{
+    color: #334155;
+    font-size: 13px;
+}
+
+.FormButtons{
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.FormButtons button{
+    border: none;
+    border-radius: 30px;
+    padding: 14px 30px;
+    background-color: #00B8D9;
+    color: #102A43;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.FormButtons button:hover{
+    background-color: #8fd9e6;
+    transform: translateY(-5px);
+}
+
+.FormButtons button:last-child{
+    background-color: #102A43;
+    color: white;
+}
+
+.FormButtons button:last-child:hover{
+    background-color: #334155;
+}
+/*2ND SECTION - APPLICATION FORM - END*/
+/*FOOTER - START*/
+footer{
+    background-color: #334155;
+    padding: 30px 90px;
+    align-items: center;
+}
+.socials{
+    display: flex;
+    justify-content: center;
+    gap: 90px;
+    
+}
+.socials img{
+    width: 25px;
+    height: auto;
+    transition: 0.3 ease;
+}
+.socials img:hover{
+    transform: translatey(-5px);
+}
+.footNav{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    align-items: center;
+}
+.footNav a{
+    color: white;
+    text-decoration: none;
+    padding-top: 20px;
+    transition: 0.3s ease;
+}
+.footNav a:hover{
+    color:#00B8D9;
+}
+.footLogo{
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
+}
+/*FOOTER - END*/
+/* TABLET RESPONSIVENESS - 1024px and below */
+@media screen and (max-width: 1024px) {
+
+    header {
+        gap: 30px;
+        justify-content: space-between;
+        padding: 15px 30px;
+        flex-wrap: wrap;
+    }
+    .Logo img {
+        width: 160px;
+    }
+
+    .navItems {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 5px;
+    }
+
+    .navItems a {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .applybutton button {
+        padding: 12px 25px;
+    }
+    /* HERO SECTION */
+    .hero{
+        border-bottom-left-radius: 70px;
+    }
+
+    .ApplyheroContent{
+        padding: 50px 60px;
+        border-bottom-left-radius: 70px;
+    }
+
+    .ApplyheroContent h1{
+        font-size: 42px;
+    }
+
+    .ApplyheroContent p{
+        font-size: 18px;
+    }
+
+    /* APPLICATION FORM */
+    .applicationForm{
+        padding: 50px 50px;
+    }
+
+    #ApplicationForm{
+        padding: 35px;
+    }
+
+    .ApplicationIntro h2{
+        font-size: 30px;
+    }
+
+    .FormRow{
+        gap: 20px;
+    }
+
+    footer {
+        padding: 30px 40px;
+    }
+
+    .socials {
+        gap: 60px;
+    }
+
+    .footNav {
+        gap: 25px;
+        flex-wrap: wrap;
+    }
+}
+/* PHONE RESPONSIVENESS - 768px and below*/
+
+@media screen and (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px 15px;
+    }
+
+    .Logo img {
+        width: 150px;
+    }
+
+    .navItems {
+        width: 100%;
+        gap: 0;
+    }
+
+    .navItems a {
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+
+    .applybutton button {
+        padding: 12px 30px;
+    }
+     /* HERO SECTION */
+    .hero{
+        border-bottom-left-radius: 50px;
+    }
+
+    .ApplyheroContent{
+        padding: 45px 35px;
+        border-bottom-left-radius: 50px;
+    }
+
+    .ApplyheroContent h1{
+        font-size: 35px;
+    }
+
+    .ApplyheroContent p{
+        font-size: 16px;
+    }
+
+    /* APPLICATION FORM */
+    .applicationForm{
+        padding: 40px 30px;
+    }
+
+    .ApplicationIntro{
+        margin-bottom: 30px;
+    }
+
+    .ApplicationIntro h2{
+        font-size: 27px;
+    }
+
+    .ApplicationIntro p{
+        font-size: 14px;
+    }
+
+    #ApplicationForm{
+        padding: 30px;
+    }
+
+    #ApplicationForm h3{
+        font-size: 20px;
+    }
+
+    .FormRow{
+        flex-direction: column;
+        gap: 0;
+        margin-bottom: 0;
+    }
+
+    .FormGroup{
+        margin-bottom: 18px;
+    }
+
+    .FormButtons{
+        flex-wrap: wrap;
+    }
+    footer {
+        padding: 30px 15px;
+    }
+
+    .socials {
+        gap: 35px;
+    }
+
+    .socials img {
+        width: 23px;
+    }
+
+    .footNav {
+        flex-direction: column;
+        gap: 5px;
+        padding-top: 20px;
+    }
+
+    .footNav a {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    .footLogo img {
+        width: 150px;
+        max-width: 100%;
+    }
+}
+/* PARA SA SMALL MOBILE PHONES - 480px and below*/
+
+@media screen and (max-width: 480px) {
+    .navItems a {
+        padding: 8px;
+        font-size: 12px;
+    }
+
+    .Logo img {
+        width: 130px;
+    }
+    /* HERO SECTION */
+    .hero{
+        border-bottom-left-radius: 35px;
+    }
+
+    .ApplyheroContent{
+        padding: 35px 20px;
+        border-bottom-left-radius: 35px;
+    }
+
+    .ApplyheroContent h1{
+        font-size: 28px;
+    }
+
+    .ApplyheroContent p{
+        font-size: 14px;
+    }
+
+    /* APPLICATION FORM */
+    .applicationForm{
+        padding: 30px 15px;
+    }
+
+    .ApplicationIntro{
+        margin-bottom: 25px;
+    }
+
+    .ApplicationIntro h2{
+        font-size: 23px;
+    }
+
+    .ApplicationIntro p{
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    #ApplicationForm{
+        padding: 20px 15px;
+        border-radius: 15px;
+    }
+
+    #ApplicationForm h3{
+        font-size: 18px;
+        margin-top: 20px;
+    }
+
+    .FormGroup label{
+        font-size: 13px;
+    }
+
+    .FormGroup input,
+    .FormGroup select,
+    .FormGroup textarea{
+        padding: 12px;
+        font-size: 13px;
+    }
+
+    .FormGroup textarea{
+        height: 110px;
+    }
+
+    .FormNote{
+        font-size: 11px;
+    }
+
+    .FormAgreement{
+        align-items: flex-start;
+    }
+
+    .FormAgreement input{
+        flex-shrink: 0;
+        margin-top: 2px;
+    }
+
+    .FormAgreement label{
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    .FormButtons{
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .FormButtons button{
+        width: 100%;
+        padding: 13px 20px;
+    }
+    .socials {
+        gap: 25px;
+    }
+
+    .footNav {
+        gap: 3px;
+    }
+}

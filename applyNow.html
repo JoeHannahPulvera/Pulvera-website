@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="css/applyNow.css">
+        <title>GlimmerTech AI - Services</title>
+    </head>
+    <body>
+        <header>
+            <div class="logo">
+                <img src="images/GlimmerTechAILogo.png" alt="GlimmerTech Logo">
+            </div>
+            <nav class="navItems">
+                <a href="index.html">Home</a>
+                <a href="aboutUS.html">About Us</a>
+                <a href="services.html">Services</a>
+                <a href="careers.html">Careers</a>
+                <a href="LearnMore.html">Learn More</a>
+                <a href="ContactUs.html">Contact Us</a>
+            </nav>
+            <div class="applybutton">
+                <button onclick="window.location.href='applyNow.html'">Apply Now</button>
+            </div>
+        </header>
+        <main>
+            <section class="hero">
+                <div class="ApplyheroContent">
+                    <h1>Job Application</h1>
+                    <p>Take the next step in your career.</p>
+                </div>
+            </section>
+            <section class="applicationForm">
+                <div class="ApplicationIntro">
+                    <h2>Start Your Application</h2>
+                    <p>Fill out the form below with your information.
+                    Make sure all details are correct before submitting.</p>
+                </div>
+
+                <div id="ApplicationForm">
+                    <form>
+
+                        <h3>Personal Information</h3>
+
+                        <div class="FormRow">
+                            <div class="FormGroup">
+                                <label>First Name:</label>
+                                <input type="text" name="firstName"
+                                    placeholder="Enter your first name" required>
+                            </div>
+
+                            <div class="FormGroup">
+                                <label>Last Name:</label>
+                                <input type="text" name="lastName"
+                                    placeholder="Enter your last name" required>
+                            </div>
+                        </div>
+
+                        <div class="FormRow">
+                            <div class="FormGroup">
+                                <label>Date of Birth:</label>
+                                <input type="date" name="birthDate" required>
+                            </div>
+
+                            <div class="FormGroup">
+                                <label>Gender:</label>
+                                <select name="gender" required>
+                                    <option value="">Select Gender</option>
+                                    <option value="Male">Male</option>
+                                    <option value="Female">Female</option>
+                                    <option value="Prefer not to say">Prefer not to say</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <h3>Contact Information</h3>
+
+                        <div class="FormRow">
+                            <div class="FormGroup">
+                                <label>Email Address:</label>
+                                <input type="email" name="email"
+                                    placeholder="example@email.com" required>
+                            </div>
+
+                            <div class="FormGroup">
+                                <label>Phone Number:</label>
+                                <input type="tel" name="phone"
+                                    placeholder="Enter your phone number" required>
+                            </div>
+                        </div>
+
+                        <div class="FormGroup">
+                            <label>Complete Address:</label>
+                            <textarea name="address"
+                                placeholder="Enter your complete address" required></textarea>
+                        </div>
+
+                        <h3>Job Information</h3>
+
+                        <div class="FormRow">
+                            <div class="FormGroup">
+                                <label>Position Applying For:</label>
+                                <select name="position" required>
+                                    <option value="">Select a Position</option>
+                                    <option value="AI Data Annotator">AI Data Annotator</option>
+                                    <option value="Map Annotator">Map Annotator</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+
+                            <div class="FormGroup">
+                                <label>Employment Type:</label>
+                                <select name="employmentType" required>
+                                    <option value="">Select Employment Type</option>
+                                    <option value="Full-time">Full-time</option>
+                                    <option value="Part-time">Part-time</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="FormGroup">
+                            <label>Why do you want to join GlimmerTech AI?</label>
+                            <textarea name="reason"
+                                placeholder="Tell us about yourself and why you are interested in this position..."
+                                required></textarea>
+                        </div>
+
+                        <h3>Required Documents</h3>
+
+                        <div class="FormGroup">
+                            <label>Upload Your Resume / CV:</label>
+                            <input type="file" name="resume"
+                                accept=".pdf,.doc,.docx" required>
+                            <p class="FormNote">Accepted formats: PDF, DOC, DOCX</p>
+                        </div>
+
+                        <div class="FormGroup">
+                            <label>Upload Your Cover Letter (Optional):</label>
+                            <input type="file" name="coverLetter"
+                                accept=".pdf,.doc,.docx">
+                            <p class="FormNote">Accepted formats: PDF, DOC, DOCX</p>
+                        </div>
+
+                        <div class="FormAgreement">
+                            <input type="checkbox" name="agreement" required>
+                            <label>I confirm that the information I provided is true and correct.</label>
+                        </div>
+
+                        <div class="FormButtons">
+                            <button type="submit">Submit Application</button>
+                            <button type="reset">Clear Form</button>
+                        </div>
+
+                    </form>
+                </div>
+            </section>
+
+        </main>
+        <footer>
+            <div class="socials">
+                <a href="#"><img src="images/facebookIcon.png.png"></a>
+                <a href="#"><img src="images/instagramIcon.png"></a>
+                <a href="#"><img src="images/xIcon.png"></a>
+            </div>
+            <div class="footNav">
+                <a href="index.html">Home</a>
+                <a href="aboutUS.html">About Us</a>
+                <a href="services.html">Services</a>
+                <a href="careers.html">Careers</a>
+                <a href="#">Contact Us</a>
+            </div>
+            <div class="footLogo">
+                <img src="images/GlimmerTechAILogo.png">
+            </div>
+        </footer>
+    </body>
+</html>
