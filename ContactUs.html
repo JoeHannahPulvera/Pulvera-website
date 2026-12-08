@@ -3,6 +3,7 @@
     <head>
         <meta charset="UTF-8">
         <link rel="stylesheet" href="css/ContactUs.css" >
+        
         <title>GlimmerTech AI - About Us</title>
     </head>
     <body>
@@ -31,15 +32,15 @@
             </section>
             <section class="contactUs">
                 <div id="ContactUSform">
-                    <form>
+                    <form id="contactForm">
                         <label>Name:</label>
-                        <input type="text" name="name" placeholder="Name">
+                        <input type="text" name="name" placeholder="Name" required>
                         <label>E-mail:</label>
-                        <input type="email" name="email" placeholder="E-mail">
-                        <textarea name="message"  placeholder="How did you hear about us?*" required></textarea>
+                        <input type="email" name="email" placeholder="E-mail" required>
+                        <textarea name="message" placeholder="How did you hear about us?" required></textarea>
                     </form>
-                    <button>Send</button>
-                    <button>Cancel</button>
+                    <button type="button" id="sendBtn">Send</button>
+                    <button type="button" id="cancelBtn">Cancel</button>
                 </div>
                 <div id="contactUsImg">
                     <img src="images/ContactUS.jpg">
@@ -57,11 +58,13 @@
                 <a href="aboutUS.html">About Us</a>
                 <a href="services.html">Services</a>
                 <a href="careers.html">Careers</a>
-                <a href="#">Contact Us</a>
+                <a href="ContactUs.html">Contact Us</a>
+                <a href="applyNow.html">Apply Now</a>
             </div>
             <div class="footLogo">
                 <img src="images/GlimmerTechAILogo.png">
             </div>
         </footer>
+    <script src="JavaScript/ContactUS.js"></script>
     </body>
 </html>
